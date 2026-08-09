@@ -1,0 +1,25 @@
+Dependencies for Project 'exemplo', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (.\startup.s)(0x6A1589C4)(--cpu Cortex-M4.fp.sp --pd "__EVAL SETA 1" -g --apcs=interwork -I"C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129"--pd "__UVISION_VERSION SETA 536" --pd "TM4C1294NCPDT SETA 1"--list .\listings\startup.lst --xref -o .\objects\startup.o --depend .\objects\startup.d)
+F (.\utils.s)(0x6A1589C4)(--cpu Cortex-M4.fp.sp --pd "__EVAL SETA 1" -g --apcs=interwork -I"C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129"--pd "__UVISION_VERSION SETA 536" --pd "TM4C1294NCPDT SETA 1"--list .\listings\utils.lst --xref -o .\objects\utils.o --depend .\objects\utils.d)
+F (.\main.c)(0x6A315F55)(--c99 -c --cpu Cortex-M4.fp.sp -D__EVAL -g -O0 --apcs=interwork --split_sections-I"C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129"-D__UVISION_VERSION="536" -DTM4C1294NCPDT-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdint.h)(0x6025BE2E)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdbool.h)(0x6025BE2C)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdio.h)(0x6025BE24)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdlib.h)(0x6025BE24)
+I (tm4c1294ncpdt.h)(0x6A1589C4)
+F (.\tm4c1294ncpdt.h)(0x6A1589C4)()
+F (.\timer.c)(0x6A31441E)(--c99 -c --cpu Cortex-M4.fp.sp -D__EVAL -g -O0 --apcs=interwork --split_sections-I"C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129"-D__UVISION_VERSION="536" -DTM4C1294NCPDT-o .\objects\timer.o --omf_browse .\objects\timer.crf --depend .\objects\timer.d)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdint.h)(0x6025BE2E)
+I (tm4c1294ncpdt.h)(0x6A1589C4)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdbool.h)(0x6025BE2C)
+F (.\UART.c)(0x6A315E62)(--c99 -c --cpu Cortex-M4.fp.sp -D__EVAL -g -O0 --apcs=interwork --split_sections-I"C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129"-D__UVISION_VERSION="536" -DTM4C1294NCPDT-o .\objects\uart.o --omf_browse .\objects\uart.crf --depend .\objects\uart.d)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdint.h)(0x6025BE2E)
+I (tm4c1294ncpdt.h)(0x6A1589C4)
+F (.\ADC.c)(0x6A315C9D)(--c99 -c --cpu Cortex-M4.fp.sp -D__EVAL -g -O0 --apcs=interwork --split_sections-I"C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129"-D__UVISION_VERSION="536" -DTM4C1294NCPDT-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdint.h)(0x6025BE2E)
+I (tm4c1294ncpdt.h)(0x6A1589C4)
+F (.\motor.c)(0x6A31441E)(--c99 -c --cpu Cortex-M4.fp.sp -D__EVAL -g -O0 --apcs=interwork --split_sections-I"C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129"-D__UVISION_VERSION="536" -DTM4C1294NCPDT-o .\objects\motor.o --omf_browse .\objects\motor.crf --depend .\objects\motor.d)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdint.h)(0x6025BE2E)
+I (tm4c1294ncpdt.h)(0x6A1589C4)
+I (C:\Users\Julia\OneDrive\Documentos\Sis. Microcontrolados\ARM\ARMCC\include\stdbool.h)(0x6025BE2C)
